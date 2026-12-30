@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Carrito</title>
+  </head>
+  <body>
+    <button id="boton">Agregar</button> <button id="botonRestar">Restar</button>
+    <p id="contador">0</p>
+
+    <script>
+      const boton = document.getElementById("boton");
+      const botonRestar= document.getElementById("botonRestar");
+      const contador = document.getElementById("contador");
+      let cantidad = 0;
+      boton.addEventListener("click", () => {
+        
+        cantidad = cantidad + 1;
+        contador.textContent = cantidad;
+      });
+      botonRestar.addEventListener("click", ()=>{
+        cantidad = cantidad - 1;
+        if (cantidad <= 0){
+            cantidad = 0;
+        }
+        contador.textContent = cantidad;
+      })
+      
+
+    </script>
+  </body>
+</html>
